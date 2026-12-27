@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"
+        android:text="البحث عن الهاتف بالصوت"
+        android:textColor="#E0E0E0"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnToggleService"
+        android:layout_width="210dp"
+        android:layout_height="210dp"
+        android:layout_marginBottom="40dp"
+        android:backgroundTint="#2E7D32"
+        android:text="تفعيل المناداة"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvSensitivityValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="حساسية الصوت (الحد): 20000"
+        android:textColor="#BDBDBD"
+        android:textSize="15sp" />
+
+    <SeekBar
+        android:id="@+id/seekSensitivity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="(كلما قل الرقم زادت الحساسية للأصوات الهادئة)"
+        android:textColor="#757575"
+        android:textSize="12sp" />
+
+</LinearLayout>
